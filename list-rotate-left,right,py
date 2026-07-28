@@ -1,0 +1,5 @@
+l=[1,2,3,4,5]
+rotatel=l[1:]+l[:1]
+print(rotatel)
+rotateR=l[-1:]+l[:-1]
+print(rotateR)
